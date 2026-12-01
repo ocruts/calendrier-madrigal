@@ -289,7 +289,7 @@ function participationRequired(day){const p=parisDate();return p.year===2026&&p.
 function goToEntry(){const target=document.getElementById('madrigalEntryForm');target.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>document.getElementById('madrigalPseudo').focus({preventScroll:true}),550)}
 function showGrandReveal(day,reward){
  const overlay=$('grandReveal');
- overlay.querySelector('h2').textContent='✨ Le coffre du '+(day===1?'1er':day)+' décembre s’ouvre ! ✨';
+ overlay.querySelector('h2').innerHTML='✨ Le coffre du '+(day===1?'1er':day)+' décembre s’ouvre ! ✨<br>Tirage au sort pour :';
  $('revealPrize').textContent='🎁 '+reward;
  $('revealChest').innerHTML=chestSvg(day)+'<span class="reveal-sparks">✨</span>';
  overlay.classList.remove('active');void overlay.offsetWidth;overlay.classList.add('active');
